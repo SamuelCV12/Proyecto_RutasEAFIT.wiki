@@ -49,13 +49,13 @@ PDF:
 
   Meaning: A physical bus can have multiple stop schedules (representing all the services that bus performs). Each stop schedule is associated with exactly one bus.
 
-8. **Stop_Schedule ──── Stop**
+**8. Stop_Schedule ──── Stop**
 
   Multiplicity: 0..* Schedules ──── 1 Stop
 
   Meaning: Each stop schedule is associated with exactly one specific stop (indicates what time the bus passes through THAT stop). A stop can have multiple schedules (different buses passing at different times).
 
-9. **Entire_Trip ──── University**
+**9. Entire_Trip ──── University**
 
   Multiplicity: * Entire Trips ──── 1 University
 
