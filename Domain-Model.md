@@ -9,9 +9,10 @@ PDF:
 ## Relationships between the classes: 
 
 **1. User ──── Entire_Trip**
+
    Multiplicity: 1 User ──── 0..* Entire Trips
 
-  Meaning: A user can carry out zero or many entire trips. Each entire trip belongs to exactly one user. This allows tracking which user performed each route search.
+   Meaning: A user can carry out zero or many entire trips. Each entire trip belongs to exactly one user. This allows tracking which user performed each route search.
 
 **2. Entire_Trip ◆──── Section**
 
