@@ -1,7 +1,9 @@
-#** Domain Model **
+# Domain Model
 made in draw.io
 
 [ Link to see the model ](https://drive.google.com/file/d/1RccjBEc5HDmVm4A7ETXFCifSHFNlgPW6/view?usp=sharing)
+
+PDF:
 [rutasEafit.drawio.pdf](https://github.com/user-attachments/files/25025759/rutasEafit.drawio.pdf)
 
 ## Relationships between the classes: 
