@@ -35,6 +35,8 @@ The **Bus Route System** is an **independent application** designed to help user
 **Site Adaptation Requirements**:  
 - The application must be adaptable to different devices, ensuring it works seamlessly on **mobile** 📱, **tablet** 📲, and **desktop** 💻 devices. The layout and design should adjust automatically to each device's screen size for a consistent user experience. 🖥️
 
+**Mockups**: [Mockups.pdf](https://github.com/user-attachments/files/25328258/Mockups.pdf)
+
 ---
 
 ### Summary 📋:
