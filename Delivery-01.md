@@ -40,7 +40,25 @@ The **Bus Route System** is an **independent application** designed to help user
 ### Summary 📋:
 This section outlines the relationship of the **bus route system** 🚌 to other products and the necessary interfaces it requires to function within the larger system of Medellín's public transportation network 🚍. The system operates efficiently, providing **real-time data** 🌍 through simple and **user-friendly interfaces** 👩‍💻, optimized for a variety of devices 📱💻.
 
-### 1.2 Product Functions
+---
+## 1.2 Product Functions 🛠️
+
+The **Bus Route System** will have several key functionalities to ensure an intuitive and efficient user experience. Below are the main features:
+
+1. **Route Search** 🔍: Users can input their starting point and destination to get the available bus routes that best fit their needs.
+
+2. **Interactive Maps** 🗺️: The system will display a real-time map with bus routes, showing the user's current location and nearby bus stops.
+
+3. **Alternative Route Suggestions** 🚗: The system will suggest alternative routes, showing the fastest options or those with fewer transfers.
+
+4. **Results Screen** 📊: After performing a search, all available routes will be displayed, with detailed information about stops, travel duration, and possible transfers.
+
+5. **User Interaction** 👩‍💻: The system will allow users to interact easily with the interface using buttons, dropdown menus, and sliders.
+
+6. **User Profile** 👤: Users will be able to create an account, save their route preferences, and access a history of past searches.
+
+7. **Mobile and Desktop Compatibility** 📱💻: The application will work seamlessly on mobile phones, tablets, and desktop computers.
+
 ### 1.3 User Characteristics
 ### 1.4 Limitations
 
