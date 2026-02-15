@@ -122,12 +122,18 @@ The **Bus Route System** will be subject to several **technical** and **regulato
 ### 3.1 Functions
 ### 3.2 Usability Requirements
 ### 3.3 Logical Database Requirements
---
+
+
+***
+
 
 ### 3.4 Constraints
 
 
-1. **Infrastructure and Resource Constraints (Project Limitations)**
+**1.**
+
+  **Infrastructure and Resource Constraints (Project Limitations)**
+
 Given that this project is developed within an academic environment, the solution's architecture is contingent upon the availability of free-to-use resources.
 
 **Utilization of Free Tiers:**
@@ -139,21 +145,28 @@ Given that this project is developed within an academic environment, the solutio
 **Limited Scalability:**
 - The design must optimize memory and processing consumption, as free servers typically impose restricted compute quotas that could impact performance during high user concurrency.
 
-2. **Legal and Regulatory Compliance (Regulatory Requirements)**
-The system must integrate with the current legal framework in Colombian territory to guarantee the security of user information.
+**2.**
+
+ **Legal and Regulatory Compliance (Regulatory Requirements)**
+
+ The system must integrate with the current legal framework in Colombian territory to guarantee the security of user information.
 
 
 **Personal Data Protection Law (Statutory Law 1581 of 2012):**
--The platform must implement explicit authorization mechanisms for the processing of personal data from the first point of contact on the web interface.
+- The platform must implement explicit authorization mechanisms for the processing of personal data from the first point of contact on the web interface.
 
 
 **Principles of Truthfulness and Purpose:** 
--All collected information (such as emailUser or nameUser) must be used exclusively for the mobility information purposes declared in the product vision.
+- All collected information (such as emailUser or nameUser) must be used exclusively for the mobility information purposes declared in the product vision.
 
 
 **Mandatory Security Protocols:**
 - To protect the integrity of data in transit, it is imperative that all communication between the client and the server be conducted exclusively via the encrypted HTTPS protocol.
---
+
+
+***
+
+
 ## 4. Video
 
 ## 5. Project Management
