@@ -59,8 +59,60 @@ The **Bus Route System** will have several key functionalities to ensure an intu
 
 7. **Mobile and Desktop Compatibility** 📱💻: The application will work seamlessly on mobile phones, tablets, and desktop computers.
 
-### 1.3 User Characteristics
-### 1.4 Limitations
+---
+## 1.3 User Characteristics 🧑‍💻
+
+The **Bus Route System** is designed to be used by **everyone**, regardless of educational level, experience, or disability. Below are the general characteristics of the intended user groups for the application:
+
+1. **Educational Level** 🎓:  
+   Users may have various educational backgrounds, ranging from university students to individuals with basic education or no formal education. The interface should be clear, simple, and accessible to users with different levels of understanding.
+
+2. **Previous Experience** 💻:  
+   Users may have **different levels of experience with mobile and web applications**. Many will be **EAFIT students** and other people from Medellín, some with limited experience in technology. Therefore, the app must be **intuitive and easy to use** for all types of users.
+
+3. **Disabilities** ♿:  
+   The application is designed to be accessible to most users, including those with **hearing or mobility impairments**. Features like **alternative text** and **subtitles** should be included for accessibility. However, **blind users** may face difficulties using the app, as it does not currently support screen reading functionality or navigation specifically designed for blind users.
+
+4. **Technical Expertise** 🛠️:  
+   The system is intended for users who do not require **advanced technical knowledge**. The interface should be designed so that anyone can use it without prior experience with apps or public transport systems.
+
+---
+
+## 1.4 Limitations ⚠️
+
+The **Bus Route System** will be subject to several **technical** and **regulatory limitations** that could affect the design and functionality of the application. Below are some key limitations:
+
+1. **Regulatory Policies** 📜:
+   - The system must comply with local **transportation regulations** in Medellín, including access to and use of data provided by the public transportation system.
+
+2. **Hardware Limitations** 🖥️:
+   - The system must be compatible with commonly used **mobile** and **desktop devices**. Older hardware devices may have limitations that affect the app’s smooth performance, especially on devices with limited resources.
+
+3. **Interfaces with Other Applications** 🔗:
+   - The application must **integrate with other transportation systems** in Medellín, such as the route and stop databases. However, the availability of **public APIs** or compatibility with certain systems may pose a **challenge**.
+
+4. **Parallel Operation** ⚙️:
+   - The system must handle **parallel operations** (such as multiple route searches simultaneously), which may require **optimization** to ensure the system remains efficient under load.
+
+5. **Control Functions** 🛠️:
+   - The system must ensure that the **information provided is accurate** in real-time. However, real-time **data updates** for bus routes may depend on external factors, such as database updates.
+
+6. **Signal Handshake Protocols** 🔄:
+   - Communication between the **app and external databases** must use **reliable communication protocols**, such as **XON-XOFF** or **ACK-NACK**, to ensure data transfer reliability.
+
+7. **Quality Requirements** 🏅:
+   - The system must be **reliable** and provide a **good user experience**. Technical failures, such as **communication disruptions** or lack of updated data, may affect service quality.
+
+8. **Criticality of the Application** ⚡:
+   - The application is **critical** for users who rely on public transport. Any failure could create confusion or delays, negatively impacting user trust.
+
+9. **Safety and Security Considerations** 🔐:
+   - The system must comply with **security standards** to protect user data, especially personal and location information.
+
+10. **Physical/Mental Considerations** 💡:
+   - The application must be **accessible** to **people with disabilities**, such as **hearing or mobility impairments**, but **blind users** may struggle to use the app due to the lack of integration with assistive technologies like **screen readers**.
+
+---
 
 ## 2. References
 
