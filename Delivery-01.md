@@ -141,13 +141,34 @@ The Bus Route System must ensure quality in use by defining measurable criteria 
 5. **Error Prevention and Recovery 🛑:** The system must facilitate quick correction of user input errors. In 100% of invalid input cases, the system must display a clear and understandable error message. Users must be able to correct the error and complete the search in less than 30 seconds.  
 **Measurement:** Controlled usability testing with predefined error scenarios.
 
+---
+### 3.3 Logical Database Requirements 🗄️:
+The Bus Route System must define the logical requirements for all information stored in the database, ensuring data consistency, integrity, availability, and proper access control to support urban mobility to and from Universidad EAFIT.
 
-### 3.3 Logical Database Requirements
-***
+1. **Route Information Management 🚌:** The system must store detailed information about public transport routes, including route ID, route name, associated stops, estimated travel time, and route segments. This information must support the route search functionality.  
+Frequency of use: High (used in every route search query).  
+Measurement: Database structure validation and functional testing.
 
+2. **Bus Stop and Location Management 📍:** The system must store bus stop data including unique stop ID, name, geographic coordinates, and associated routes. A route may include multiple stops, and a stop may belong to multiple routes (many-to-many relationship).  
+Frequency of use: High (each time a route is calculated).  
+Measurement: Entity-relationship model validation and query testing.
 
+3. **User Data Management 👤:** The system must store registered user information including unique user ID, institutional email, and saved route preferences. The email field must be unique for each user.  
+Frequency of use: Medium (during login and saved route access).  
+Integrity constraint: Unique constraint on email attribute.  
+Measurement: Database constraint testing.
+
+4. **Search History Records 🔎:** The system must store user search history including origin, destination, date, and time of query for system improvement and usage analysis.  
+Frequency of use: Medium to High.  
+Data retention requirement: Search history data must be retained for a minimum period of 6 months.  
+Measurement: Data retention policy verification.
+
+5. **Data Integrity and Access Control 🔐:** The database must enforce referential integrity between routes, stops, and users. The system must prevent deletion of routes or stops if related records exist without prior update. Only administrators may modify route and stop data, while regular users may only perform read operations.  
+Accessing capabilities: Role-based access control must be implemented.  
+Measurement: Role-permission testing and integrity validation.
+
+---
 ### 3.4 Constraints
-
 
 **1.**
 
@@ -184,8 +205,7 @@ Given that this project is developed within an academic environment, the solutio
 
 
 ***
-
-
+--- 
 ## 4. Video
 
 ## 5. Project Management
