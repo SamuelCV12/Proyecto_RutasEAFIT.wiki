@@ -121,7 +121,6 @@ The **Bus Route System** will be subject to several **technical** and **regulato
 --- 
 
 ## 3. Specific Requirements:
----
 
 ### 3.1 Functions:
 
