@@ -131,25 +131,31 @@ The system shall enable at least 90% of first-time users to obtain a valid route
 A valid route shall include origin, destination, estimated travel time, and trip sections.  
 **Verification:** Usability testing with representative users.
 
+
 **UR02 – Route Search Response Time ⚡:**  
 The system shall display route search results in less than 3 seconds in at least 95% of queries under normal network conditions.  
 **Verification:** Performance testing and response time monitoring.
+
 
 **UR03 – Route Search Interaction Efficiency 🖱️:** 
 The system shall allow users to complete a standard route search in no more than 5 main user interactions.  
 **Verification:** Interaction flow analysis and controlled usability testing.
 
+
 **UR04 – User Satisfaction Level 😊:**  
 The system shall achieve a minimum average user satisfaction rating of 4.0 on a 5-point scale after task completion.  
 **Verification:** Post-task user satisfaction surveys.
+
 
 **UR05 – Error Message Clarity 🛑:**
 The system shall display a clear and understandable error message in 100% of invalid input cases during route searches.  
 **Verification:** Controlled usability testing with predefined invalid input scenarios.
 
+
 **UR06 – Error Recovery Time ⏱️:**  
 The system shall allow users to correct invalid input and successfully complete the route search within 30 seconds in at least 90% of error scenarios.  
 **Verification:** Controlled usability testing with timed error correction scenarios.
+
 
 ---
 ### 3.3 Logical Database Requirements 🗄️:
@@ -160,24 +166,29 @@ The system shall store route information including route ID, route name, estimat
 **Frequency of use:** High.  
 **Verification:** Database schema validation and functional testing.
 
+
 **DBR02 – Stop-Route Relationship 📍**  
 The system shall store bus stop information including stop ID, stop name, and geographic coordinates, and shall support a many-to-many relationship between routes and stops.  
 **Frequency of use:** High.  
 **Verification:** Entity-relationship model validation and query testing.
+
 
 **DBR03 – User Email Uniqueness 👤**  
 The system shall enforce uniqueness of the institutional email attribute for each registered user.  
 **Frequency of use:** Medium.  
 **Verification:** Database constraint testing.
 
+
 **DBR04 – Search History Retention 🔎**  
 The system shall retain user search history records, including origin, destination, date, and time, for a minimum period of 6 months.  
 **Frequency of use:** Medium to High.  
 **Verification:** Data retention policy validation.
 
+
 **DBR05 – Referential Integrity Enforcement 🔐**  
 The system shall enforce referential integrity between related route, stop, and user records in the database.  
 **Verification:** Integrity constraint testing.
+
 
 **DBR06 – Role-Based Access Control 🔒**  
 The system shall restrict modification of route and stop data to authorized administrator roles and allow read-only access to regular users.  
