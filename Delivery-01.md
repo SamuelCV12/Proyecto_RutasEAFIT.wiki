@@ -119,11 +119,30 @@ The **Bus Route System** will be subject to several **technical** and **regulato
 ## 2. References
 
 ## 3. Specific Requirements
+
 ### 3.1 Functions
-### 3.2 Usability Requirements
+
+
+### 3.2 Usability Requirements 🧑‍💻:
+The Bus Route System must ensure quality in use by defining measurable criteria of effectiveness, efficiency, and user satisfaction within the context of urban mobility to and from Universidad EAFIT.
+
+1. **Effectiveness in Route Search 🎯:** The system must allow users to successfully complete a route search between EAFIT University and any location in Medellín without external assistance. At least 90% of first-time users must obtain a valid route on their first attempt. A valid route must include origin, destination, estimated travel time, and trip sections.  
+**Measurement:** Usability testing with representative users.
+
+2. **Efficiency in Response Time ⚡:** The system must display route search results quickly. Results must be shown in less than 3 seconds in 95% of queries under normal network conditions. A visual loading indicator must be displayed while processing the request.  
+**Measurement:** Performance testing and response time monitoring.
+
+3. **Efficiency in User Interaction 🖱️:** The route search process must require a minimal number of steps. A standard route search must be completed in no more than 5 main interactions. The interface must not require advanced technical knowledge.  
+**Measurement:** Interaction flow analysis and user testing.
+
+4. **User Satisfaction Level 😊:** The system must provide a clear and trustworthy user experience. At least 85% of users must rate the application 4 or higher on a 5-point scale after using it. Users must perceive the route information as clear and useful.  
+**Measurement:** Post-task user satisfaction surveys.
+
+5. **Error Prevention and Recovery 🛑:** The system must facilitate quick correction of user input errors. In 100% of invalid input cases, the system must display a clear and understandable error message. Users must be able to correct the error and complete the search in less than 30 seconds.  
+**Measurement:** Controlled usability testing with predefined error scenarios.
+
+
 ### 3.3 Logical Database Requirements
-
-
 ***
 
 
