@@ -122,7 +122,7 @@ The **Bus Route System** will be subject to several **technical** and **regulato
 
 ### 3.1 Functions
 
-
+---
 ### 3.2 Usability Requirements 🧑‍💻:
 The Bus Route System must ensure quality in use by defining measurable criteria of effectiveness, efficiency, and user satisfaction within the context of urban mobility to and from Universidad EAFIT.
 
