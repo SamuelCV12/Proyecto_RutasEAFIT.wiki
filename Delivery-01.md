@@ -116,15 +116,20 @@ The **Bus Route System** will be subject to several **technical** and **regulato
 
 ---
 
-## 2. References
+## 2. References:
 
-## 3. Specific Requirements
+--- 
 
-### 3.1 Functions
+## 3. Specific Requirements:
+---
+
+### 3.1 Functions:
+
 
 ---
 ### 3.2 Usability Requirements 🧑‍💻:
 The Bus Route System shall satisfy the following usability requirements to ensure measurable effectiveness, efficiency, and user satisfaction in the context of urban mobility to and from Universidad EAFIT.
+
 
 **UR01 – Route Search Effectiveness 🎯:**
 The system shall enable at least 90% of first-time users to obtain a valid route between Universidad EAFIT and any location in Medellín on their first attempt without external assistance.  
