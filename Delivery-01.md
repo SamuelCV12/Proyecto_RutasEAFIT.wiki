@@ -124,51 +124,68 @@ The **Bus Route System** will be subject to several **technical** and **regulato
 
 ---
 ### 3.2 Usability Requirements 🧑‍💻:
-The Bus Route System must ensure quality in use by defining measurable criteria of effectiveness, efficiency, and user satisfaction within the context of urban mobility to and from Universidad EAFIT.
+The Bus Route System shall satisfy the following usability requirements to ensure measurable effectiveness, efficiency, and user satisfaction in the context of urban mobility to and from Universidad EAFIT.
 
-1. **Effectiveness in Route Search 🎯:** The system must allow users to successfully complete a route search between EAFIT University and any location in Medellín without external assistance. At least 90% of first-time users must obtain a valid route on their first attempt. A valid route must include origin, destination, estimated travel time, and trip sections.  
-**Measurement:** Usability testing with representative users.
+**UR01 – Route Search Effectiveness 🎯:**
+The system shall enable at least 90% of first-time users to obtain a valid route between Universidad EAFIT and any location in Medellín on their first attempt without external assistance.  
+A valid route shall include origin, destination, estimated travel time, and trip sections.  
+**Verification:** Usability testing with representative users.
 
-2. **Efficiency in Response Time ⚡:** The system must display route search results quickly. Results must be shown in less than 3 seconds in 95% of queries under normal network conditions. A visual loading indicator must be displayed while processing the request.  
-**Measurement:** Performance testing and response time monitoring.
+**UR02 – Route Search Response Time ⚡:**  
+The system shall display route search results in less than 3 seconds in at least 95% of queries under normal network conditions.  
+**Verification:** Performance testing and response time monitoring.
 
-3. **Efficiency in User Interaction 🖱️:** The route search process must require a minimal number of steps. A standard route search must be completed in no more than 5 main interactions. The interface must not require advanced technical knowledge.  
-**Measurement:** Interaction flow analysis and user testing.
+**UR03 – Route Search Interaction Efficiency 🖱️:** 
+The system shall allow users to complete a standard route search in no more than 5 main user interactions.  
+**Verification:** Interaction flow analysis and controlled usability testing.
 
-4. **User Satisfaction Level 😊:** The system must provide a clear and trustworthy user experience. At least 85% of users must rate the application 4 or higher on a 5-point scale after using it. Users must perceive the route information as clear and useful.  
-**Measurement:** Post-task user satisfaction surveys.
+**UR04 – User Satisfaction Level 😊:**  
+The system shall achieve a minimum average user satisfaction rating of 4.0 on a 5-point scale after task completion.  
+**Verification:** Post-task user satisfaction surveys.
 
-5. **Error Prevention and Recovery 🛑:** The system must facilitate quick correction of user input errors. In 100% of invalid input cases, the system must display a clear and understandable error message. Users must be able to correct the error and complete the search in less than 30 seconds.  
-**Measurement:** Controlled usability testing with predefined error scenarios.
+**UR05 – Error Message Clarity 🛑:**
+The system shall display a clear and understandable error message in 100% of invalid input cases during route searches.  
+**Verification:** Controlled usability testing with predefined invalid input scenarios.
+
+**UR06 – Error Recovery Time ⏱️:**  
+The system shall allow users to correct invalid input and successfully complete the route search within 30 seconds in at least 90% of error scenarios.  
+**Verification:** Controlled usability testing with timed error correction scenarios.
 
 ---
 ### 3.3 Logical Database Requirements 🗄️:
-The Bus Route System must define the logical requirements for all information stored in the database, ensuring data consistency, integrity, availability, and proper access control to support urban mobility to and from Universidad EAFIT.
+The Bus Route System shall define the following logical database requirements to ensure data consistency, integrity, availability, and controlled access.
 
-1. **Route Information Management 🚌:** The system must store detailed information about public transport routes, including route ID, route name, associated stops, estimated travel time, and route segments. This information must support the route search functionality.  
-Frequency of use: High (used in every route search query).  
-Measurement: Database structure validation and functional testing.
+**DBR01 – Route Data Storage 🚌**  
+The system shall store route information including route ID, route name, estimated travel time, and route segments.  
+**Frequency of use:** High.  
+**Verification:** Database schema validation and functional testing.
 
-2. **Bus Stop and Location Management 📍:** The system must store bus stop data including unique stop ID, name, geographic coordinates, and associated routes. A route may include multiple stops, and a stop may belong to multiple routes (many-to-many relationship).  
-Frequency of use: High (each time a route is calculated).  
-Measurement: Entity-relationship model validation and query testing.
+**DBR02 – Stop-Route Relationship 📍**  
+The system shall store bus stop information including stop ID, stop name, and geographic coordinates, and shall support a many-to-many relationship between routes and stops.  
+**Frequency of use:** High.  
+**Verification:** Entity-relationship model validation and query testing.
 
-3. **User Data Management 👤:** The system must store registered user information including unique user ID, institutional email, and saved route preferences. The email field must be unique for each user.  
-Frequency of use: Medium (during login and saved route access).  
-Integrity constraint: Unique constraint on email attribute.  
-Measurement: Database constraint testing.
+**DBR03 – User Email Uniqueness 👤**  
+The system shall enforce uniqueness of the institutional email attribute for each registered user.  
+**Frequency of use:** Medium.  
+**Verification:** Database constraint testing.
 
-4. **Search History Records 🔎:** The system must store user search history including origin, destination, date, and time of query for system improvement and usage analysis.  
-Frequency of use: Medium to High.  
-Data retention requirement: Search history data must be retained for a minimum period of 6 months.  
-Measurement: Data retention policy verification.
+**DBR04 – Search History Retention 🔎**  
+The system shall retain user search history records, including origin, destination, date, and time, for a minimum period of 6 months.  
+**Frequency of use:** Medium to High.  
+**Verification:** Data retention policy validation.
 
-5. **Data Integrity and Access Control 🔐:** The database must enforce referential integrity between routes, stops, and users. The system must prevent deletion of routes or stops if related records exist without prior update. Only administrators may modify route and stop data, while regular users may only perform read operations.  
-Accessing capabilities: Role-based access control must be implemented.  
-Measurement: Role-permission testing and integrity validation.
+**DBR05 – Referential Integrity Enforcement 🔐**  
+The system shall enforce referential integrity between related route, stop, and user records in the database.  
+**Verification:** Integrity constraint testing.
+
+**DBR06 – Role-Based Access Control 🔒**  
+The system shall restrict modification of route and stop data to authorized administrator roles and allow read-only access to regular users.  
+**Verification:** Role-permission testing.
 
 ---
-### 3.4 Constraints
+
+### 3.4 Constraints:
 
 **1.**
 
