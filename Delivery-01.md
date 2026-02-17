@@ -123,7 +123,7 @@ The **Bus Route System** will be subject to several **technical** and **regulato
 ## 3. Specific Requirements:
 
 ### 3.1 Functions:
-**FR-01 ** 
+**FR-01** 
 The system shall allow users to select Universidad EAFIT as either the origin or destination of a trip.
 
 **FR-02**
@@ -156,7 +156,7 @@ The system shall calculate and display the estimated transportation cost of each
 **FR-11**
 The system shall allow users to compare multiple route options.
 
-**FR-12*
+**FR-12**
 The system shall allow users to select and view detailed information for a specific route.
 
 **FR-13**
