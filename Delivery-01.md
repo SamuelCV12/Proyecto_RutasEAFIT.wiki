@@ -294,10 +294,12 @@ Given that this project is developed within an academic environment, the solutio
 **Mandatory Security Protocols:**
 - To protect the integrity of data in transit, it is imperative that all communication between the client and the server be conducted exclusively via the encrypted HTTPS protocol.
 
-
-***
 --- 
-## 4. Video
+## 4. 📹 **Video :**  
+Este video ofrece una explicación clara y visual sobre el proyecto.  
+Ideal para profundizar, entender mejor y ver ejemplos en acción.
+
+🔗 [Ver video en YouTube](https://www.youtube.com/watch?v=-M0Xe2S0Uyc)
 
 
 ## 5. Project Management
