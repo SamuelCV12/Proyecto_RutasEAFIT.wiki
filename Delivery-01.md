@@ -123,6 +123,65 @@ The **Bus Route System** will be subject to several **technical** and **regulato
 ## 3. Specific Requirements:
 
 ### 3.1 Functions:
+**FR-01 ** 
+The system shall allow users to select Universidad EAFIT as either the origin or destination of a trip.
+
+**FR-02**
+The system shall allow users to select a destination or origin from a list of key locations in Medellín.
+
+**FR-03**
+The system shall allow users to enter a custom starting point or destination.
+
+**FR-04**
+The system shall generate available public transportation routes between the selected origin and destination.
+
+**FR-05**
+The system shall display step-by-step route instructions for each generated route.
+
+**FR-06**
+The system shall indicate the required transportation modes (metro, bus, cable car, etc.) for each route.
+
+**FR-07**
+The system shall display transfer points and stations for each route.
+
+**FR-08**
+The system shall calculate and display the estimated total travel time.
+
+**FR-09**
+The system shall calculate and display estimated walking time to and from stations or stops.
+
+**FR-10**
+The system shall calculate and display the estimated transportation cost of each route.
+
+**FR-11**
+The system shall allow users to compare multiple route options.
+
+**FR-12*
+The system shall allow users to select and view detailed information for a specific route.
+
+**FR-13**
+The system shall display a visual representation of the route on a map.
+
+**FR-14**
+The system shall provide clear identification of starting and ending points on the map.
+
+**FR-15**
+The system shall allow users to filter routes based on criteria such as shortest time or lowest cost.
+
+**FR-16**
+The system shall notify users if no routes are available between the selected locations.
+
+**FR-17**
+The system shall allow users to update or modify their selected origin and destination.
+
+**FR-18**
+The system shall provide route information in an organized and easy-to-read format.
+
+**FR-19**
+The system shall store and retrieve frequently searched routes.
+
+**FR-20**
+The system shall allow users to access the system through a web interface.
 
 
 ---
