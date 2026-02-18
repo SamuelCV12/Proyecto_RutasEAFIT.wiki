@@ -117,7 +117,9 @@ The **Bus Route System** will be subject to several **technical** and **regulato
 ---
 
 ## 2. References:
-
+PROYECTS SIMILAR TO OURS: 
+https://ruc.udc.es/entities/publication/e557e0a0-67f7-4d86-ba79-fe8e254a21b3
+https://repositorio.upse.edu.ec/server/api/core/bitstreams/6fd4cfbb-e640-4de8-b92b-ae34127cba76/content
 --- 
 
 ## 3. Specific Requirements:
