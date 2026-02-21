@@ -121,21 +121,21 @@ The **Bus Route System** will be subject to several **technical** and **regulato
  This section explains why we are making this system and the information we used to plan it.
 
 
- a) Target Group and Needs
+ 1) Target Group and Needs
 
 Based on our research and the **Product Vision Board**, we identified the following:
 * **User Profile**: The application is aimed at **Universidad EAFIT students**, visitors, and people who are not familiar with Medellin's geography
 * **Main Problems**: Users face a lack of clear information about which transportation modes to use (buses, metro, or cable cars) and how to combine them.
 * **App Usage**: It is designed for users who need clear and reliable guidance to travel between **Universidad EAFIT** and important locations like hospitals and tourist attractions.
 
- b) Background Information
+ 2) Background Information
 
 This project is an informative and interactive mobile application that allows users to plan public transportation routes.
 * **Architecture**: The system uses a **Web/Backend Server** to manage business logic and route planning, connected via **HTTPS**.
 * **Data Integration**: We use a **Database Server** containing specific data on Medellin's public transport, including key locations and routes.
 * **Technical Foundation**: The logic is supported by a structured data model that includes entities like **Bus_Route**, **Stop_Schedule**, and **Bus_Fare** to manage costs and times.
 
-c) Problems to Solve
+3) Problems to Solve
 
 The system wants to fix these specific problems:
 * **Travel-related Stress**: It aims to reduce the confusion and stress many people face when using the public transportation system.
