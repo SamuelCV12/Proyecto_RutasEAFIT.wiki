@@ -334,3 +334,6 @@ Ideal para profundizar, entender mejor y ver ejemplos en acción.
 
 
 ## 5. Project Management
+
+**Weekly01:**
+[WeeklyPI01.pdf](https://github.com/user-attachments/files/25470205/WeeklyPI01.pdf)
