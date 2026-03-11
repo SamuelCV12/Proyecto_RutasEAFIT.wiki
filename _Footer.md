@@ -1,6 +1,6 @@
 # MEMBERS
 
-* Ana Angarita
-* Oriana Vayoles
-* Samuel Correa
-* Maria Laura Tafur
+* Ana Angarita (Programador)
+* Oriana Vayoles (Scrum Máster-Analista)
+* Samuel Correa (Téster)
+* Maria Laura Tafur (Arquitecta)
