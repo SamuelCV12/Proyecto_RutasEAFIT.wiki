@@ -21,7 +21,7 @@ The system follows a modern containerization architecture, ensuring the applicat
 
    * **Database Service Container:**
        * We utilize PostgreSQL 15.17 to manage structured data, including stop coordinates, bus route names, and current fares in COP.
-       * The Web and Database containers communicate via an internal TCP/IP network on port 5432, ensuring the data remains isolated from the public internet for security purposes.
+       * The Web and Database containers communicate via an internal TCP/IP network, ensuring the data remains isolated from the public internet for security purposes.
 
    3. **Persistence and Networking**: To ensure the system is both functional and reliable, we have implemented specific data handling strategies:
    * **Data Persistence:** A Docker Volume (+volume_from) links the containerized storage to the physical disk of the host machine. This ensures that route information and source code remain intact even if the containers are restarted or updated.
