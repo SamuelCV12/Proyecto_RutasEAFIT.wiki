@@ -25,7 +25,7 @@ The system follows a modern containerization architecture, ensuring the applicat
 
    3. **Persistence and Networking**: To ensure the system is both functional and reliable, we have implemented specific data handling strategies:
    * **Data Persistence:** A Docker Volume (+volume_from) links the containerized storage to the physical disk of the host machine. This ensures that route information and source code remain intact even if the containers are restarted or updated.
-   *  **Network Protocols:** External access is managed through HTTP/HTTPS on port 8000, providing a standard and secure entry point for the EAFIT community.
+   *  **Network Protocols:** External access is managed through HTTP/HTTPS, providing a standard and secure entry point for the EAFIT community.
 
 ---
 
