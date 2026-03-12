@@ -35,3 +35,25 @@ The system follows a modern containerization architecture, ensuring the applicat
 
 ### Link **Deployment Diagram**: https://drive.google.com/file/d/1SyUbjJ20yDT-4D39FuskevH-_ZnwXaTI/view?usp=drive_link
 
+---
+
+## 1.2 **Diagrama de Componentes**
+
+---
+
+## 1.3. **Data Model**
+
+---
+
+## **2. Mockups**
+
+---
+
+## **3. Video**
+
+---
+
+## **5. Project management**
+
+
+
