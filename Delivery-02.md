@@ -2,37 +2,58 @@
 
 ---
 ## 1. **Architecture & Data**
-### 1.1. Deployment Diagram
----
+### **1.1. Deployment Diagram**
+The deployment diagram illustrates the network topology and containerized architecture of the RutasEAFIT application. The system is designed following a microservices-oriented approach using Docker, which ensures process isolation, code portability, and seamless deployment across any compatible host environment.
 
-## **Technical Overview: Deployment Architecture - RutasEAFIT**
-The system follows a modern containerization architecture, ensuring the application is scalable, maintainable, and highly efficient in its resource consumption.
-   1. **The Client Node (Frontend)**: The user journey begins on the student's device (Smartphone or PC), where a Web Browser serves as the execution   environment for the user interface.
+## **System Components**
+### **1. Client Device (Client Browser)**
+Represents the end-user's web browser. This node has a dual communication responsibility:
 
-* **Map Rendering:** The system integrates the Leaflet.js API, which communicates with external OpenStreetMap servers via HTTPS.
+ - **With the Main Server:** Performs HTTP/HTTPS requests to fetch the user interface and submit payload data (e.g., route searches, login credentials).
+ - **With the External Map Node:** Connects directly and securely (HTTPS) to the OpenStreetMap external API to download visual map tiles rendered by the Leaflet.js library. This design pattern significantly offloads processing load from the main backend server.
 
-* **Efficiency:** By loading map tiles directly into the user's browser, we significantly reduce the processing load and bandwidth requirements on our main server.
+### **2. Execution Environment (Docker Host)**
+This is the physical server or virtual machine hosting the container engine. Within this environment, two primary nodes (containers) operate, communicating via an isolated internal Docker network.
 
- 2. **Docker Host Infrastructure**: The core of the application is hosted within a Docker Host, allowing us to isolate distinct technologies into controlled environments known as containers.
+### **A. Web Node (RutasEAFIT_Web)**
+The logical core of the application. It handles business logic, transfer calculations, and HTML template rendering.
 
-   * **Web Service Container (Backend):**
-      * This container is built on a lightweight Alpine Linux distribution to maximize performance and minimize security risks.
-      * It runs Python 3.10.20 and the Django framework, which handles the complex routing logic and intelligent search filters, such as the "Fastest" or "Cheapest" route options.
+ - **Operating System:** Built upon a lightweight Debian Linux base image (derived from python:3.10-slim) to optimize resource consumption.
 
-   * **Database Service Container:**
-       * We utilize PostgreSQL 15.17 to manage structured data, including stop coordinates, bus route names, and current fares in COP.
-       * The Web and Database containers communicate via an internal TCP/IP network, ensuring the data remains isolated from the public internet for security purposes.
+ - **Tech Stack:** Executes Python 3.10 and the Django 4.2 framework, encapsulating all RutasEAFIT application artifacts.
 
-   3. **Persistence and Networking**: To ensure the system is both functional and reliable, we have implemented specific data handling strategies:
-   * **Data Persistence:** A Docker Volume (+volume_from) links the containerized storage to the physical disk of the host machine. This ensures that route information and source code remain intact even if the containers are restarted or updated.
-   *  **Network Protocols:** External access is managed through HTTP/HTTPS, providing a standard and secure entry point for the EAFIT community.
+### **B. Database Node (RutasEAFIT-DB:1.0)**
+Manages the system's transactional persistence, storing locations, transport routes, geographic coordinates, and user accounts.
+
+ - **Operating System:** Utilizes Alpine Linux 3.23.3, an ultra-lightweight distribution focused on security and memory efficiency.
+
+ - **Tech Stack:** Runs the PostgreSQL 15.17 relational database engine.
+
+### **C. Persistent Storage (DB Data)**
+Since containers are ephemeral by nature (data is lost upon termination), the database mounts a persistent volume (postgres_data). This artifact ensures that all real-world public transport data from Medellín survives system reboots, container rebuilds, or updates.
+
+### **3. External Node (Leaflet / OpenStreetMap API)**
+A third-party service hosted outside the project's infrastructure. It provisions the open-source interactive maps that the client's browser consumes directly, driven by the frontend configuration.
+
+## **Communication Protocols**
+- **HTTP/HTTPS:** Utilized for all external communications between the end-user, the web server, and third-party map services.
+
+- **TCP/IP (Port 5432):** Dedicated internal and private communication channel between the Web container and the Database container. By deliberately not exposing the database to the public internet, a crucial cybersecurity layer is established.
+
+## **Technical Justification**
+This specific architecture was selected for the Minimum Viable Product (MVP) due to the following reasons:
+
+1. **High Cohesion and Low Coupling:** If the database tier requires additional resources, it can be scaled or migrated independently from the web server.
+
+2. **Resource Efficiency:** The strategic use of slim and alpine base images keeps the overall project footprint minimal, enabling cost-effective deployment on cloud platforms (e.g., Render, Railway).
+
+3. **Optimized User Experience (UX):** Delegating the heavy graphical rendering of the map to the client's browser and leveraging an external CDN prevents computational bottlenecks on the backend server.
 
 ---
 
 ## **Deployment Diagram**
 
-<img width="1313" height="541" alt="image" src="https://github.com/user-attachments/assets/7b8f9bcf-da09-41ed-841d-c9ceeeec51c0" />
-
+<img width="1230" height="512" alt="image" src="https://github.com/user-attachments/assets/7ee4915b-b035-44a8-8936-dd2127701f84" />
 
 ### Link **Deployment Diagram**: https://drive.google.com/file/d/1SyUbjJ20yDT-4D39FuskevH-_ZnwXaTI/view?usp=drive_link
 
