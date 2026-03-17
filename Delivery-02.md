@@ -96,7 +96,6 @@ The information architecture is hierarchically structured to reduce cognitive lo
 The design proposes intuitive interactions with immediate visual feedback:
 - **Input Interactions:** Users interact via standard text fields for authentication, and clear dropdown menus to define departure and arrival points. A quick-interaction toggle button (swap icon) allows users to reverse origin and destination with a single click.
 - **Active State Feedback:** The system communicates the active selection through prominent color shifts. For instance, applying the "Fastest" filter transforms the inactive state (white) into a solid blue block, confirming the action. Similarly, badges change to green or orange to highlight elements like "BEST" or "Selected".
-- **Drill-down Navigation:** Users delve deeper into the data by clicking prominent Call-to-Action (CTA) buttons, such as "Select This Route," which span the full width of the card to maximize the touch target area.
 - **Step-by-Step Wizard Interaction:** Within the map interface, users control their progress through a pagination or wizard system. Interacting with the "Next Step" button simultaneously updates the highlighted map marker and the textual instruction in the sidebar, synchronizing the reading flow with the geographic location.
 
 ### Mockups: 
