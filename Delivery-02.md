@@ -68,6 +68,40 @@ This specific architecture was selected for the Minimum Viable Product (MVP) due
 ---
 
 ## **2. Mockups**
+### **User Interface (UI) and User Experience (UX) Design - Sprint 2 Mockups** 
+
+This section documents the visual design and information architecture of the RutasEAFIT (Route Finder) application, represented through high-fidelity mockups. The design employs a modern aesthetic based on Glassmorphism (translucent cards) and a high-contrast color palette to ensure readability and accessibility.
+
+Below is a detailed breakdown of how the solution's views address the Sprint 2 requirements:
+
+### **1. What? (Main content groups)**
+The interface logically groups information into five main functional blocks, designed to guide the user from access to real-time navigation:
+- **Authentication & Access Group:** Contains the login and registration forms, grouping credential capture fields (email, password, full name).
+- **Search & Preferences Group:** Located on the main screen, it groups the origin and destination selectors alongside trip optimization filters (Fastest, Direct, Cheapest).
+- **Results & Summary Group:** Displays the catalog of available routes based on the search query. It groups key metrics for each option: bus name/number, route type (direct or mixed), estimated time, and total fare.
+- **Detailed Itinerary Group:** Upon selecting a route, the information is broken down into:
+  * **Trip Header:** Departure/arrival times and total cost.
+  * **Timeline:** A sequential grouping of all transit stops along the route.
+  * **Alternatives:** A list of other buses or services at different schedules.
+- **Geographic Navigation Group:** In the interactive map view, content is divided into the spatial representation (the map) and a step-by-step navigation sidebar.
+
+### **2. Where? (Structure of the information)**
+The information architecture is hierarchically structured to reduce cognitive load, utilizing a Card-based UI design:
+- **Top-Down Hierarchy:** The natural reading flow consistently begins with primary actions at the top (e.g., selecting Origin/Destination) and renders the output vertically below.
+- **Visual Isolation via Cards:** Each route or information component (e.g., the "Choose Your Bus" or "All Stops Along Route" blocks) is encapsulated within its own card featuring rounded corners and soft drop shadows, establishing clear context boundaries.
+- **Itinerary Structure (Timeline):** Stop data is structured along a vertical axis (Timeline) on the left, connecting numbered nodes that visually map the progress from the starting point (orange) to the destination (teal).
+- **Spatial Distribution in Navigation:** In the interactive map view, the viewport is strategically partitioned: 70% of the visual area (left) is dedicated to the geographic context (map), while 30% (right) is structured as a floating sidebar containing actionable data and navigation controls.
+
+### **3. How? (Basic description and visualization of user-interface interaction)**
+The design proposes intuitive interactions with immediate visual feedback:
+- **Input Interactions:** Users interact via standard text fields for authentication, and clear dropdown menus to define departure and arrival points. A quick-interaction toggle button (swap icon) allows users to reverse origin and destination with a single click.
+- **Active State Feedback:** The system communicates the active selection through prominent color shifts. For instance, applying the "Fastest" filter transforms the inactive state (white) into a solid blue block, confirming the action. Similarly, badges change to green or orange to highlight elements like "BEST" or "Selected".
+- **Drill-down Navigation:** Users delve deeper into the data by clicking prominent Call-to-Action (CTA) buttons, such as "Select This Route," which span the full width of the card to maximize the touch target area.
+- **Step-by-Step Wizard Interaction:** Within the map interface, users control their progress through a pagination or wizard system. Interacting with the "Next Step" button simultaneously updates the highlighted map marker and the textual instruction in the sidebar, synchronizing the reading flow with the geographic location.
+
+### Mockups: 
+
+
 
 ---
 
