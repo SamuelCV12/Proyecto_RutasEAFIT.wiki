@@ -100,6 +100,8 @@ The design proposes intuitive interactions with immediate visual feedback:
 - **Step-by-Step Wizard Interaction:** Within the map interface, users control their progress through a pagination or wizard system. Interacting with the "Next Step" button simultaneously updates the highlighted map marker and the textual instruction in the sidebar, synchronizing the reading flow with the geographic location.
 
 ### Mockups: 
+[MockupsRutasEAFIT2.0.pdf](https://github.com/user-attachments/files/26040059/MockupsRutasEAFIT2.0.pdf)
+
 
 
 
