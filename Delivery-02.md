@@ -80,7 +80,7 @@ This specific architecture was selected for the Minimum Viable Product (MVP) due
 
 - Stop_Schedule: Represents a specific instance in time when a bus arrives at a stop. It includes methods such as getWaitTime() to estimate the user's waiting time, and isNextArrival() to check if the bus is approaching.
 
-- Section: A section is the part of an Entire_Trip with its name, sectionOrder, and hour for the arrival and departure, with the methods for calculating the duration of a section and validating the connection between diferent sections.
+- Section: A section is the part of an Entire_Trip with its name, sectionOrder, and hour for the arrival and departure, with the methods for calculating the duration of a section and validating the connection between different sections.
 
 - Entire_Trip: Is the collection of sections including the whole duration, cost, and distance of the trip; it has a method that generates the steps of the entire trip step by step.
 
@@ -103,7 +103,7 @@ and a place is in a trip.
 
 Entire_Trip (1) <>---- (*)   Section (Composition)
 
-A trip is composed of diferent sections and a section is only on one trip.
+A trip is composed of different sections and a section is only on one trip.
 
 Bus_Route (1) --- (*) Route_Stop  (Association)
 
