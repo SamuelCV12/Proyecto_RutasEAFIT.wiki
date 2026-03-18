@@ -65,7 +65,67 @@ This specific architecture was selected for the Minimum Viable Product (MVP) due
 
 ## 1.3. **Data Model**
 
----
+![diagClass](https://github.com/user-attachments/assets/7820923f-bb65-476d-89ae-9c13a40f0ad0)
+
+
+### **Description**
+
+**These are the classes implemented for the purpose of this project:**
+
+- User: implements all the data a user gives to the website, including the process of login, register and authentication.
+
+- Place: Is the general view of the place the user is located or is planning to arrive. It has attributes such as the name, longitude, altitude, and its address in string for the user to locate themselves.
+
+- Stop: Has the location of the stop a bus passes through, including the neighborhood, its name and a method for getting the distance.
+
+- Stop_Schedule: has the time of an instance of a Stop, with the methods such as getWaitTime to give the time estimated for waiting for the bus and isNextArrival for knowing if the bus has arrived.
+
+- Section: A section is the part of an Entire_Trip with its name, sectionOrder, and hour for the arrival and departure, with the methods for calculating the duration of a section and validating the connection between different sections.
+
+- Entire_Trip: Is the collection of sections including the whole duration, cost, and distance of the trip; it has a method that generates the steps of the entire trip step by step.
+
+- Bus: is the instance of a bus with its id. 
+
+- Bus_Route: is the instance of a route done by a bus; it has the beginning of the route and its ending, and also it has the fare of the bus. It has the method that gives the information if the route is available at the current time. 
+
+- Route_Stop: a class with the order of the stops in a route
+
+### Relations between classes.
+
+User    (1) ---- (0..*)     Entire_Trip (Association)
+
+One user carries out 0 or many trips.
+
+Place  (1) --- (2)  Entire_Trip  (Association)
+
+A trip has 2 places (Origin and Destination)
+and a place is in a trip.
+
+Entire_Trip (1) <>---- (*)   Section (Composition)
+
+A trip is composed of diferent sections and a section is only on one trip.
+
+Bus_Route (1) --- (*) Route_Stop  (Association)
+
+One Bus_Route has various Route_Stops
+
+Route_Stop (*) ---- (1)  Stop  (Association)
+
+One Stop has various Route_Stops
+
+Stop (1) ---- (*) Section  (Association)
+
+An stop has many sections with the stop as the origin  
+
+Stop (1) ---- (*) Section  (Association)
+
+An stop has many sections with the stop as the destination
+
+Bus (1) ---- (0..*) Stop_Schedule  (Association)
+
+One bus posseses 0 or various stop schedules
+
+
 
 ## **2. Mockups**
 ### **User Interface (UI) and User Experience (UX) Design - Sprint 2 Mockups** 
