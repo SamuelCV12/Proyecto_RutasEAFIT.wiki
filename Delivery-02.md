@@ -74,13 +74,13 @@ This specific architecture was selected for the Minimum Viable Product (MVP) due
 
 - User: implements all the data a user gives to the website, including the process of login, register and authentication.
 
-- Place: Is the general view of the place the user is located or is planning to arrive. It has attributes such as the name, longitude, altitude, and its address in string for the user to locate themselves.
+- Place: Is the general view of the place the user is located or is planning to arrive. It has attributes such as the name, longitude, latitude, and its address in string for the user to locate themselves.
 
 - Stop: Has the location of the stop a bus passes through, including the neighborhood, its name and a method for getting the distance.
 
-- Stop_Schedule: has the time of an instance of a Stop, with the methods such as getWaitTime to give the time estimated for waiting for the bus and isNextArrival for knowing if the bus has arrived.
+- Stop_Schedule: Represents a specific instance in time when a bus arrives at a stop. It includes methods such as getWaitTime() to estimate the user's waiting time, and isNextArrival() to check if the bus is approaching.
 
-- Section: A section is the part of an Entire_Trip with its name, sectionOrder, and hour for the arrival and departure, with the methods for calculating the duration of a section and validating the connection between different sections.
+- Section: A section is the part of an Entire_Trip with its name, sectionOrder, and hour for the arrival and departure, with the methods for calculating the duration of a section and validating the connection between diferent sections.
 
 - Entire_Trip: Is the collection of sections including the whole duration, cost, and distance of the trip; it has a method that generates the steps of the entire trip step by step.
 
@@ -115,7 +115,7 @@ One Stop has various Route_Stops
 
 Stop (1) ---- (*) Section  (Association)
 
-An stop has many sections with the stop as the origin  
+A stop has many sections with the stop as the origin  
 
 Stop (1) ---- (*) Section  (Association)
 
@@ -123,7 +123,15 @@ An stop has many sections with the stop as the destination
 
 Bus (1) ---- (0..*) Stop_Schedule  (Association)
 
-One bus posseses 0 or various stop schedules
+One bus possesses 0 or various stop schedules
+
+Section (*) ---- (0..1) Bus_Route (Association)
+
+A section uses zero or one bus route (zero if the section is a walking segment).
+
+Stop_Schedule (0..*) ---- (1) Stop (Association) 
+
+Multiple schedules are registered at one specific physical stop.
 
 
 PDF: 
