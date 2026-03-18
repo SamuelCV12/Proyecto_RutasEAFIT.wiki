@@ -126,6 +126,11 @@ Bus (1) ---- (0..*) Stop_Schedule  (Association)
 One bus posseses 0 or various stop schedules
 
 
+PDF: 
+[diagClases.pdf](https://github.com/user-attachments/files/26100789/diagClases.pdf)
+
+
+
 
 ## **2. Mockups**
 ### **User Interface (UI) and User Experience (UX) Design - Sprint 2 Mockups** 
