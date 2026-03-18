@@ -119,7 +119,7 @@ A stop has many sections with the stop as the origin
 
 Stop (1) ---- (*) Section  (Association)
 
-An stop has many sections with the stop as the destination
+A stop has many sections with the stop as the destination
 
 Bus (1) ---- (0..*) Stop_Schedule  (Association)
 
