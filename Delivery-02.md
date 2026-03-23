@@ -60,7 +60,8 @@ This specific architecture was selected for the Minimum Viable Product (MVP) due
 ---
 
 ## 1.2 **Diagrama de Componentes**
-
+<img width="1382" height="548" alt="Diagrama_componentesP1 drawio" src="https://github.com/user-attachments/assets/970fd583-0526-45a3-8ac0-b834901f5071" />
+https://drive.google.com/file/d/1Vc2zdIWRFZohRGAORa7r5ViupN7UCsgS/view?usp=sharing
 ---
 
 ## 1.3. **Data Model**
