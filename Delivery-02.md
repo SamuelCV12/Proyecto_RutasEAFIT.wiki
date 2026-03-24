@@ -65,15 +65,16 @@ This specific architecture was selected for the Minimum Viable Product (MVP) due
 
 ### Link **Components Diagram**: https://drive.google.com/file/d/1SSZ-_hYUlqSX9eAUbf7rf3CAyIgzJDO1/view?usp=sharing
 
-DESCRIPTION:
+## **DESCRIPTION:**
 
-The system is divided into three main layers. The Front layer contains two interface components: the Web Interface, built with Django Templates, HTML5 and Bootstrap 5, and the Mobile Interface, which supports responsive design and PWA. All communication from this layer to the backend goes exclusively through an HTTP Request port — the frontend never connects directly to the database.
+The system is divided into three main layers. 
+- **The Front layer:** contains two interface components: the Web Interface, built with Django Templates, HTML5 and Bootstrap 5, and the Mobile Interface, which supports responsive design and PWA. All communication from this layer to the backend goes exclusively through an HTTP Request port — the frontend never connects directly to the database.
 
-The Backend layer, built on Python 3.10 and Django 4.2, is the core of the application. It contains six components: the Django Web Server acts as the main HTTP entry point and dispatches requests to the Route Manager (business logic), the URL Manager (HTTP routing), the Authentication module (session management), the Search Manager (route filtering), and the Search History module (query log). 
+- **The Backend layer:** built on Python 3.10 and Django 4.2, is the core of the application. It contains six components: the Django Web Server acts as the main HTTP entry point and dispatches requests to the Route Manager (business logic), the URL Manager (HTTP routing), the Authentication module (session management), the Search Manager (route filtering), and the Search History module (query log). 
 
-The Django Web Server also communicates with Django Admin for administrative tasks. An external Leaflet.js API connects to the frontend to provide map tiles and route visualization, labeled as ROUTES.
+- The Django Web Server also communicates with Django Admin for administrative tasks. An external Leaflet.js API connects to the frontend to provide map tiles and route visualization, labeled as ROUTES.
 
-The Database layer contains only PostgreSQL as the relational engine, accessed exclusively by the backend through the Django ORM (which lives inside the Backend layer) via a Data Access port. This ensures no other layer can read or write to the database directly.
+- **The Database layer:** contains only PostgreSQL as the relational engine, accessed exclusively by the backend through the Django ORM (which lives inside the Backend layer) via a Data Access port. This ensures no other layer can read or write to the database directly.
 
 ---
 
