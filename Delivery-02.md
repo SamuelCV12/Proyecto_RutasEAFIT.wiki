@@ -65,7 +65,7 @@ This specific architecture was selected for the Minimum Viable Product (MVP) due
 
 ### Link **Components Diagram**: https://drive.google.com/file/d/1SSZ-_hYUlqSX9eAUbf7rf3CAyIgzJDO1/view?usp=sharing
 
-DESCRIPCION:
+DESCRIPTION:
 
 The system is divided into three main layers. The Front layer contains two interface components: the Web Interface, built with Django Templates, HTML5 and Bootstrap 5, and the Mobile Interface, which supports responsive design and PWA. All communication from this layer to the backend goes exclusively through an HTTP Request port — the frontend never connects directly to the database.
 
