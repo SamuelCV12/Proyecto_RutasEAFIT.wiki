@@ -200,6 +200,8 @@ The design proposes intuitive interactions with immediate visual feedback:
 ---
 
 ## **5. Project management**
+
+Weekly02: [WeeklyPI (1).pdf](https://github.com/user-attachments/files/26213789/WeeklyPI.1.pdf)
  
 **Next week**, the team will focus on initiating the development phase by selecting and implementing the first user story of the project. Based on the defined requirements and existing system design, we will begin building the core functionalities of the web application
 
