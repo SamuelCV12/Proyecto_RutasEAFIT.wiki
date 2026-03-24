@@ -211,6 +211,9 @@ We should start defining tasks clearly at the beginning of each sprint and assig
 
 We should stop working in isolation and delaying decisions, as this slows down progress and creates inconsistencies. It is important to avoid poor communication and lack of coordination, since these are the main causes of delays in the project.
 
+You can see requirements with updated status, sprint, and responsible individuals. 
+Here: 
+
 
 
 
