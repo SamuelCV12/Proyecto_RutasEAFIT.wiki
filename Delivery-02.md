@@ -60,9 +60,10 @@ This specific architecture was selected for the Minimum Viable Product (MVP) due
 ---
 
 ## 1.2 **Component diagram**
-<img width="1152" height="548" alt="Diagrama_componentesP1_drawio drawio" src="https://github.com/user-attachments/assets/10690f98-c720-4985-9c65-990aefc5441f" />
 
-### Link **Components Diagram**: https://drive.google.com/file/d/1oOsMVsYQDRKxGG1zL7frPgjabOWWpN2k/view?usp=sharing
+<img width="1091" height="612" alt="Diagrama_componentesP1_drawio (1) drawio" src="https://github.com/user-attachments/assets/4de83f06-e76d-4fc3-afa8-4a5be5c0ba14" />
+
+### Link **Components Diagram**: https://drive.google.com/file/d/1SSZ-_hYUlqSX9eAUbf7rf3CAyIgzJDO1/view?usp=sharing
 
 DESCRIPCION:
 
@@ -72,7 +73,7 @@ The Backend layer, built on Python 3.10 and Django 4.2, is the core of the appli
 
 The Django Web Server also communicates with Django Admin for administrative tasks. An external Leaflet.js API connects to the frontend to provide map tiles and route visualization, labeled as ROUTES.
 
-The Database layer contains a single PostgreSQL relational engine, accessed exclusively by the backend through the Django ORM abstraction layer via a Data Access port. This ensures that no layer other than the backend can read or write to the database, following standard security and design principles.
+The Database layer contains only PostgreSQL as the relational engine, accessed exclusively by the backend through the Django ORM (which lives inside the Backend layer) via a Data Access port. This ensures no other layer can read or write to the database directly.
 
 ---
 
