@@ -200,6 +200,24 @@ The design proposes intuitive interactions with immediate visual feedback:
 ---
 
 ## **5. Project management**
+ 
+** 1. ** Next week, the team will focus on initiating the development phase by selecting and implementing the first user story of the project. Based on the defined requirements and existing system design, we will begin building the core functionalities of the web application
+
+What should we start doing (process improvements)?
+
+We should start defining tasks clearly at the beginning of each sprint and assigning responsibilities immediately to avoid confusion. We also need to track progress consistently and communicate more frequently as a team to ensure alignment during development.
+
+What should we stop doing (process problems and bottlenecks)?
+
+We should stop working in isolation and delaying decisions, as this slows down progress and creates inconsistencies. It is important to avoid poor communication and lack of coordination, since these are the main causes of delays in the project.
+
+
+
+
+
+
+
+
 
 
 
