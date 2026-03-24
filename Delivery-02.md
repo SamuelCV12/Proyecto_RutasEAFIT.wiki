@@ -60,8 +60,19 @@ This specific architecture was selected for the Minimum Viable Product (MVP) due
 ---
 
 ## 1.2 **Component diagram**
-<img width="1382" height="548" alt="Diagrama_componentesP1 drawio" src="https://github.com/user-attachments/assets/970fd583-0526-45a3-8ac0-b834901f5071" />
-https://drive.google.com/file/d/1Vc2zdIWRFZohRGAORa7r5ViupN7UCsgS/view?usp=sharing
+<img width="1152" height="548" alt="Diagrama_componentesP1_drawio drawio" src="https://github.com/user-attachments/assets/10690f98-c720-4985-9c65-990aefc5441f" />
+
+LINK: <img width="1152" height="548" alt="Diagrama_componentesP1_drawio drawio" src="https://github.com/user-attachments/assets/10690f98-c720-4985-9c65-990aefc5441f" />
+
+DESCRIPCION:
+
+The system is divided into three main layers. The Front layer contains two interface components: the Web Interface, built with Django Templates, HTML5 and Bootstrap 5, and the Mobile Interface, which supports responsive design and PWA. All communication from this layer to the backend goes exclusively through an HTTP Request port — the frontend never connects directly to the database.
+
+The Backend layer, built on Python 3.10 and Django 4.2, is the core of the application. It contains six components: the Django Web Server acts as the main HTTP entry point and dispatches requests to the Route Manager (business logic), the URL Manager (HTTP routing), the Authentication module (session management), the Search Manager (route filtering), and the Search History module (query log). 
+
+The Django Web Server also communicates with Django Admin for administrative tasks. An external Leaflet.js API connects to the frontend to provide map tiles and route visualization, labeled as ROUTES.
+
+The Database layer contains a single PostgreSQL relational engine, accessed exclusively by the backend through the Django ORM abstraction layer via a Data Access port. This ensures that no layer other than the backend can read or write to the database, following standard security and design principles.
 
 ---
 
@@ -71,6 +82,8 @@ https://drive.google.com/file/d/1Vc2zdIWRFZohRGAORa7r5ViupN7UCsgS/view?usp=shari
 
 
 ### **Description**
+
+
 
 **These are the classes implemented for the purpose of this project:**
 
