@@ -62,7 +62,7 @@ This specific architecture was selected for the Minimum Viable Product (MVP) due
 ## 1.2 **Component diagram**
 <img width="1152" height="548" alt="Diagrama_componentesP1_drawio drawio" src="https://github.com/user-attachments/assets/10690f98-c720-4985-9c65-990aefc5441f" />
 
-LINK: <img width="1152" height="548" alt="Diagrama_componentesP1_drawio drawio" src="https://github.com/user-attachments/assets/10690f98-c720-4985-9c65-990aefc5441f" />
+### Link **Components Diagram**: https://drive.google.com/file/d/1oOsMVsYQDRKxGG1zL7frPgjabOWWpN2k/view?usp=sharing
 
 DESCRIPCION:
 
