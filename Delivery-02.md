@@ -64,6 +64,7 @@ This specific architecture was selected for the Minimum Viable Product (MVP) due
 
 ### Link **Components Diagram**: https://drive.google.com/file/d/1SSZ-_hYUlqSX9eAUbf7rf3CAyIgzJDO1/view?usp=sharing
 
+---
 ## **DESCRIPTION:**
 
 The system is divided into three main layers. 
@@ -81,10 +82,10 @@ The system is divided into three main layers.
 
 ![diagClass](https://github.com/user-attachments/assets/7820923f-bb65-476d-89ae-9c13a40f0ad0)
 
+## PDF: [diagClases.pdf](https://github.com/user-attachments/files/26100789/diagClases.pdf)
 
+---
 ## **Description**
-
-
 
 **These are the classes implemented for the purpose of this project:**
 
@@ -149,12 +150,7 @@ Stop_Schedule (0..*) ---- (1) Stop (Association)
 
 Multiple schedules are registered at one specific physical stop.
 
-
-PDF: 
-[diagClases.pdf](https://github.com/user-attachments/files/26100789/diagClases.pdf)
-
-
-
+---
 
 ## **2. Mockups**
 ### **User Interface (UI) and User Experience (UX) Design - Sprint 2 Mockups** 
