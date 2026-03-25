@@ -199,23 +199,31 @@ The design proposes intuitive interactions with immediate visual feedback:
 ## **3. Video**
 
 ---
-
 ## **5. Project management**
 
-Weekly02: [WeeklyPI (1).pdf](https://github.com/user-attachments/files/26213789/WeeklyPI.1.pdf)
- 
-**Next week**, the team will focus on initiating the development phase by selecting and implementing the first user story of the project. Based on the defined requirements and existing system design, we will begin building the core functionalities of the web application
+### Weekly Meetings
+* **Weekly02:** [WeeklyPI (1).pdf](https://github.com/user-attachments/files/26213789/WeeklyPI.1.pdf)
 
-**What should we start doing (process improvements)?**
+*(Note: Individual answers regarding tasks and obstacles are recorded in the attached PDF).*
 
-We should start defining tasks clearly at the beginning of each sprint and assigning responsibilities immediately to avoid confusion. We also need to track progress consistently and communicate more frequently as a team to ensure alignment during development.
+### Sprint Retrospective
+* **What should we continue to do (best practices)?**
+  * We should continue to help each other when issues arise during the project's development. It is also important to keep researching the technologies we are using, in order to gain a deeper understanding that allows us to solve problems more quickly and efficiently.
+* **What should we start doing (process improvements)?**
+  * We should start defining tasks clearly at the beginning of each sprint and assigning responsibilities immediately to avoid confusion. We also need to track progress consistently and communicate more frequently as a team to ensure alignment during development.
+* **What should we stop doing (process problems and bottlenecks)?**
+  * We should stop working in isolation and delaying decisions, as this slows down progress and creates inconsistencies. It is important to avoid poor communication and lack of coordination, since these are the main causes of delays in the project.
 
-**What should we stop doing (process problems and bottlenecks)?**
+### Class Assignments
+* Class assignments have been documented and developed in the project repository.
 
-We should stop working in isolation and delaying decisions, as this slows down progress and creates inconsistencies. It is important to avoid poor communication and lack of coordination, since these are the main causes of delays in the project.
+### Requirements
+* You can see requirements with updated status, sprint, and responsible individuals here: https://github.com/users/SamuelCV12/projects/2
 
-You can see requirements with updated status, sprint, and responsible individuals. 
-Here: https://github.com/users/SamuelCV12/projects/2
+
+
+
+
 
 
 
