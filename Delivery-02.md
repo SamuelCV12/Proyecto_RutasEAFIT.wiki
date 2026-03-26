@@ -193,6 +193,8 @@ The design proposes intuitive interactions with immediate visual feedback:
 
 ## **3. Video**
 
+### **Link:** https://youtu.be/XhSeGAW-_hc?feature=shared
+
 ---
 ## **5. Project management**
 
