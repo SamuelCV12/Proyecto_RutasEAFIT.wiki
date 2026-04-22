@@ -66,18 +66,18 @@
 ---
 
 ## **4. Project Management**
-### **4.1Weekly Meetings**
+### **4.1 Weekly Meetings**
 
 ---
-###**4.3. Retrospective**
-
----
-
-##**5. Sprint Review**
+### **4.3. Retrospective**
 
 ---
 
-Video implementación API IA:
+## **5. Sprint Review**
+
+---
+
+## **Video implementación API IA:**
 
 https://github.com/user-attachments/assets/20601dae-8546-4436-8a85-44edf40b1296
 
