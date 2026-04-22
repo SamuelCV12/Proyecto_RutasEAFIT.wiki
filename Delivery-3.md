@@ -3,6 +3,10 @@
 ---
 ## **1. Architecture & Data**
 ### **1.1. Deployment Diagram**
+<img width="1146" height="665" alt="image" src="https://github.com/user-attachments/assets/df6097b4-8116-4280-a473-595a274f7563" />
+
+### **Link Deployment Diagram:** https://app.diagrams.net/#G1SyUbjJ20yDT-4D39FuskevH-_ZnwXaTI#%7B"pageId"%3A"mIe7aVsvKFNDiSale25p"%7D
+
 
 ---
 
