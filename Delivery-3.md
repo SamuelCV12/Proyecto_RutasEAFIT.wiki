@@ -393,7 +393,25 @@ The user must perform the following actions while the evaluator times and observ
 
 ### **3.11 Instructions for the User**
 
+### **1. Welcome and Appreciation**
 
+- "Hello, and thank you very much for participating in this session. Your help is essential to our team. We are currently developing a mobility tool, and we want to get your honest feedback on how it works."
+
+### **2. Purpose of the Test**
+
+- "Before we begin, I want to make it completely clear that we are evaluating the application today, not you. There are no right or wrong actions. Any difficulties you encounter will help us identify areas for improvement in the design. Please be as honest as possible; critical feedback is actually more useful to us than positive feedback."
+
+### **3. Methodology: Think Aloud Protocol**
+
+- "While you are completing the tasks, I am going to ask a special favor of you: please think out loud. Tell me what you are looking at, what you are trying to do, what you expect to happen when you click a certain button, and if anything confuses you. This helps us understand your thought process as you navigate the app."
+
+### **4. Evaluator Role and Autonomy**
+
+- "I will be right here observing and taking notes. I likely won't answer questions like 'How do I do this?' immediately, because we want to see how you would naturally resolve the situation if you were using the app entirely on your own. Once the test is over, we will have a dedicated space to discuss any questions or doubts you had."
+
+### **5. Presentation of the Initial Scenario**
+
+"Now, I'd like you to imagine the following situation: 'You need to get from EAFIT University to San Antonio Park at a specific time, and you want to find the fastest option available.' When you are ready, you can start with the first task, which is to register and log in to the application. After that, attempt to complete your goal of navigating to San Antonio from the University."
 
 ---
 ### **3.12 Test Execution Results (Minimum Two Users)**
