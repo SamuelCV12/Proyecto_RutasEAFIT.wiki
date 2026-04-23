@@ -339,12 +339,61 @@ A brief final dialogue to dive deeper into the user experience.
 ---
 ### **3.9 Test Procedure Description**
 
+The process will be conducted individually with each test user and will strictly adhere to the following phases:
+
+### **Phase 1: Technical Preparation (Pre-test)**
+
+ - **Setup:** The evaluation team verifies that the Docker containers are running and the database is populated with the route data.
+
+ - **Environment Reset:** Browser cache and cookies are cleared to ensure the user starts from the Login screen.
+
+ - **Tool Provisioning:** The evaluator prepares the observation sheet and the stopwatch.
+
+### **Phase 2: Briefing and Instructions**
+
+ - **Onboarding:** The peer tester is welcomed, and the objective of the test is explained.
+
+ - **Script Reading:** Initial instructions are read, and the user is asked to employ the "Think Aloud" protocol.
+
+ - **User Scenario:** The user is presented with the following use case: "You are a student who just finished class at EAFIT and need to get to San Antonio park quickly for an appointment. Use the application to find the best option and understand what you will encounter along the way."
+
+### **Phase 3: Task Execution**
+The user must perform the following actions while the evaluator times and observes the process:
+
+ - **Registration/Access:** Create an account or log into the platform.
+
+ - **Search:** Input "EAFIT University" as the origin and "San Antonio" as the destination.
+
+ - **Filtering:** Select the "Fastest" option from the search results.
+
+ - **Details Analysis:** Enter the selected route, review the fare and ETA (Estimated Time of Arrival), and read the AI-generated advice.
+
+ - **Map Navigation:** Open the interactive map, progress through the stops using the navigation controls, and click on at least two markers to read the AI-generated landmarks and contextual data.
+
+**Phase 4: Feedback Collection**
+
+- **Quantitative Questionnaire:** The test user is asked to rate several platform features on a scale of 1 to 5 (with 5 being the highest score and 1 the lowest).
+
+- **Qualitative Interview:** The evaluator asks the 3 open-ended questions regarding the user's overall experience, frustrations, and suggestions.
+
 ---
 ### **3.10 Evaluator Role**
+
+- **Set the Context:** Provide the initial scenario and use case to the test user.
+
+- **Observe:** Track the user's every move, paying close attention to where they click, where they hesitate, and which interface elements they ignore.
+
+- **Encourage the "Think Aloud" Protocol:** If the user remains silent for an extended period, the evaluator may briefly intervene with neutral prompts such as, "What are you thinking right now?" or "What do you expect to happen if you click there?"
+
+- **Record Evidence:** Log execution times, errors committed, and any spontaneous comments made by the test user.
+
+- **Manage the Closure:** Administer the data collection instruments (Likert scale and open-ended questions) once the interaction is completely finished.
 
 ---
 
 ### **3.11 Instructions for the User**
+
+
 
 ---
 ### **3.12 Test Execution Results (Minimum Two Users)**
