@@ -79,6 +79,8 @@ Third-party services hosted outside the project's infrastructure:
 ---
 ### **3.3 Scope of Evaluation**
 
+### **Functionalities / Modules to Evaluate:**
+
 For this usability and acceptance test, the scope will be limited to the four core modules of the user flow, integrating both standard navigation and the new Artificial Intelligence capabilities.
 
 **1. Authentication and Registration Module**
@@ -110,6 +112,33 @@ For this usability and acceptance test, the scope will be limited to the four co
 - **Step-by-step Navigation:** Usage of iterative controls ("Next Step" and "Prev") to progress geographically along the route.
 
 - **AI Popups Validation:** Interaction with map markers (pins) to display and evaluate the contextual AI recommendations (landmarks, safety, and area utility at each specific stop).
+
+### **Out of Scope Features**
+To ensure the usability test remains focused on the core user flow and the Artificial Intelligence interaction, the following features will not be evaluated during this testing session:
+
+**1. Real-Time Geolocation**
+
+- The platform renders the route path and map nodes based on static data from the PostgreSQL database.
+
+- Live GPS tracking of buses in transit and real-time traffic updates will not be evaluated.
+
+**2. Financial Transactions and Payment Gateways**
+
+- Although the UI displays projected fares, the application will not process real or simulated payments.
+
+- Balance top-ups and integrations with payment systems are strictly excluded from this assessment.
+
+**3. Advanced User Management**
+
+- The authentication module will be tested strictly on its "happy path" (ideal flow).
+
+- Secondary features such as email password recovery or advanced user profile editing are not part of the success criteria for this test.
+
+**4. Administration Panel and Data Loading**
+
+- The test is designed exclusively for the client-facing interface (student/campus visitor role).
+
+- The usability of the internal backend administration panel and the console commands used to load route data files will not be evaluated.
 
 ---
 
@@ -169,14 +198,143 @@ To ensure the testing session proceeds without technical disruptions and generat
 ---
 ### **3.5 User Profile Definition**
 
+**Type of User to Evaluate:** University Student / Campus Visitor
+
+**1. Technological Proficiency Level**
+
+- **Level:** Intermediate
+- **Description:** The user must be familiar with the daily use of smartphones and web applications. Prior experience using mapping tools (such as Google Maps, Waze, or Apple Maps) and on-demand service apps (like Uber, Rappi, or similar) is expected, ensuring that standard UI patterns like map "pins", "routes", and "hamburger menus" are intuitive to them.
+
+**2. Target Age Group**
+
+- **Range:** 17 to 26 years old.
+
+- **Context:** Focused on the university student demographic, who are digital natives and expect immediate feedback from user interfaces. Testing with this demographic ensures a rigorous evaluation of the AI's response times and the map's overall fluidity.
+
+3. **Prior Knowledge**
+
+- **Domain Expertise:** No technical knowledge of programming or databases is required. However, the user must possess a basic geographical awareness of key landmarks in Medellin (or at a minimum, be able to identify Metro station names and major shopping malls).
 ---
 ### **3.6 Success Metrics**
+
+**Metrics and Success Criteria**
+
+**1. Effectiveness: Task Completion Rate**
+
+ - **Metric:** Percentage of users who successfully complete the flow from Login to opening a popup on the map.
+
+ - **Success Criteria:** 100%. Given the linear nature of the flow, any drop-off or interruption is considered a critical system failure.
+
+**2. Efficiency: Average Time on Task**
+
+ - **Search Task:** The user must find and select a route in under 2 minutes.
+
+ - **AI Query Task:** The user must open the map and read a stop advisory in under 30 seconds from the moment they enter the route details view.
+
+ - **Success Criteria:** An overall average navigation time (from start to the map view) of under 4 minutes.
+
+**3. Technical Quality: API Error Rate**
+
+- **Metric:** Number of content generation failures (e.g., 429 Quota Exceeded or 404 Model Not Found errors) during the testing sessions.
+
+- **Success Criteria:** 0 technical errors. This validates that the implemented caching and error-handling mechanisms ensure the user always receives a fallback message, even in the event of an API failure.
+
+**4. Qualitative Usability: AI Utility Scale**
+
+- **Metric:** Rating of the tips provided by Gemini on a 1 to 5 scale (where 1 is "Not useful at all" and 5 is "Very useful for my journey").
+
+- **Success Criteria:** An average rating of 3 or higher. This will validate that the engineered prompt is successfully generating accurate, specific references for Medellín.
+
+**5. Memorability: Perceived Ease of Use**
+
+- **Metric: Binary response (Yes/No) to the question:** "Could you repeat this process tomorrow without needing an explanation of how the app works?"
+
+- **Success Criteria:** 80% affirmative responses.
 
 ---
 ### **3.7 Usability Indicators**
 
+To measure the performance of RutasEAFIT, the following Key Performance Indicators (KPIs) will be utilized:
+
+### **1. Effectiveness Indicators**
+Measures whether the user achieves their goal without critical errors.
+
+- **Task Success Rate:** Calculated by dividing the number of successfully completed tasks by the total number of attempted tasks.
+
+- **Formula:** (Successful Tasks / Total Tasks) * 100
+
+- **Target:** 100% for the search flow and 80% for the AI advice query.
+
+- **User Error Rate:** Number of erroneous clicks or navigational confusions (e.g., clicking on non-interactive elements).
+
+- **Target:** An average of fewer than 3 errors per session.
+
+### **2. Efficiency Indicators**
+Measures the speed and effort required for the user to navigate the app.
+
+**Average Time on Task:** Total time it takes the user from initiating the search to viewing the map.
+
+- **Target:** 4 minutes.
+
+**Level of Autonomy:** Percentage of users who complete the flow without asking questions to the evaluation team.
+
+- **Formula:** (Unassisted Users / Total Users) * 100
+
+- **Target:** 100% (The application must be inherently intuitive).
+
+### **3. Satisfaction Indicators**
+Measures the comfort and acceptability of the system, particularly regarding the AI integration.
+
+**Perceived Usability Scale:** A quick post-test questionnaire where the user rates how easy the app was to use on a scale of 1 to 5.
+
+- **Target:** Average score greater than 3/5.
+
+**AI Utility Score:** A specific question assessing whether the "AI Advisor" advice or the map popups genuinely aided the user's spatial orientation.
+
+- **Target:** 3/5.
+
+Recommendation Level: Based on the question, "Would you recommend this app to an exchange student?"
+
+Target: 80% affirmative responses.
+
 ---
 ### **3.8 Scales and Instruments**
+
+To ensure comprehensive data collection, a mixed-methods approach will be employed, combining quantitative data (metrics) and qualitative data (perceptions). The selected instruments are:
+
+### **1. Direct Observation Guide**
+
+- **Components:** Stopwatch to measure Time on Task.
+
+    - Binary checklist (Pass / Fail) for Task Success Rate.
+
+    - **"Friction Points" log:** A dedicated space to record user doubts or errors (e.g., "The user attempted to click the text instead of the button").
+
+- **Objective:** To obtain objective data regarding system efficiency and effectiveness.
+
+### **2. Satisfaction Questionnaire (1–5 Likert Scale)**
+Upon completing the test, the user will answer a structured questionnaire using a Likert scale, where 1 is "Strongly Disagree / Very Difficult" and 5 is "Strongly Agree / Very Easy".
+
+- **Evaluation Items:**
+
+     - **Ease of Use:** "I found it easy to find a route to my destination."
+
+     - **AI Utility:** "The AI Advisor's tips provided me with information I didn't previously know."
+
+     - **Visual Clarity:** "The pins and the route line on the map are easy to interpret."
+
+     - **Confidence:** "I would follow this application's recommendations for a real-world trip."
+
+- **Objective:** To quantify the user's subjective perception.
+
+### **3. Semi-structured Interview (Open-ended Questions)**
+A brief final dialogue to dive deeper into the user experience.
+
+- "What surprised you the most about the advice provided by the artificial intelligence?"
+
+- "At what point in the process did you experience the most confusion or doubt?"
+
+- "If you had to use this app to get to an exam in 15 minutes, which feature would give you the most confidence?"
 
 ---
 ### **3.9 Test Procedure Description**
