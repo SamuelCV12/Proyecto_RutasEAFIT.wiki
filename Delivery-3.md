@@ -416,11 +416,175 @@ The user must perform the following actions while the evaluator times and observ
 ---
 ### **3.12 Test Execution Results (Minimum Two Users)**
 
+#### User 1 — University Student
+
+**Profile Description:**
+University student.
+
+**Tasks Performed:**
+Searched for a route from Universidad EAFIT to Parque San Antonio, selecting the fastest option.
+
+**Metrics Collected:**
+- Task completion time: 2 minutes 40 seconds
+- Task completion rate: 100% — successfully completed
+- Errors: 0
+
+**Usability Scores (Likert 1–5):**
+- Ease of use: 4/5
+- AI Utility: 4/5
+- Visual clarity of map: 4/5
+- Confidence for real-world use: 4/5
+
+**Observations and Issues Encountered:**
+- Successfully identified the different stops along the route.
+- Suggested that the AI should not take as long to load the stop information.
+- Found the detailed stop breakdown useful within the interface.
+- Did not consider stop photos necessary since they already know the stops, but valued the detailed stop descriptions.
+- Noted that the AI took a noticeable amount of time to load the stop information.
+
+---
+
+#### User 2 — University Student
+
+**Profile Description:**
+University student.
+
+**Tasks Performed:**
+Searched for a route from Universidad EAFIT to Parque San Antonio, successfully registered, and selected the fastest route.
+
+**Metrics Collected:**
+- Task completion time: 3 minutes 17 seconds
+- Task completion rate: 100%
+- Errors: 0
+
+**Usability Scores (Likert 1–5):**
+- Ease of use: 4/5
+- AI Utility: 5/5
+- Visual clarity of map: 4/5
+- Confidence for real-world use: 4/5
+
+**Observations and Issues Encountered:**
+- Described the app as very fluid and fast with good overall performance.
+- Noted that even for foreign users, the interface feels very intuitive.
+- Found the AI-generated tips very interesting, especially those related to EAFIT as an origin or destination.
+- Suggested adding a language toggle option to the interface.
+
+---
+
+#### User 3 — University Student
+
+**Profile Description:**
+University student.
+
+**Tasks Performed:**
+Performed the same task: searched for a route from Universidad EAFIT to Parque San Antonio.
+
+**Metrics Collected:**
+- Task completion rate: 100%
+- Errors: 1 — attempted to set the same location as both origin and destination
+
+**Usability Scores (Likert 1–5):**
+- Ease of use: 4/5
+- AI Utility: 4/5
+- Visual clarity of map: 4/5
+- Confidence for real-world use: 4/5
+
+**Observations and Issues Encountered:**
+- Noted that parts of the interface appear in English while others appear in Spanish simultaneously — recommended fixing the language inconsistency.
+- Suggested exploring whether the app could be connected or integrated with the Moovit application.
+- Highlighted that the system handles errors well when the user attempts to set the same place as both origin and destination.
+- Pointed out that some routes that do not directly involve EAFIT still pass through the university.
+- Suggested merging the "Most Direct" and "Cheapest" filters since both currently display the same price.
+- Recommended adding bus photos to help users identify the correct bus at the stop.
+
+---
+
+#### User 4 — Professor
+
+**Profile Description:**
+University professor.
+
+**Tasks Performed:**
+Searched for a route from Universidad EAFIT to Parque San Antonio and navigated through the interactive map.
+
+**Metrics Collected:**
+- Task completion time: 1 minute 40 seconds
+- Task completion rate: 100%
+- Errors: 0
+
+**Usability Scores (Likert 1–5):**
+- Ease of use: 5/5
+- AI Utility: 5/5
+- Visual clarity of map: 5/5
+- Confidence for real-world use: 5/5
+
+**Observations and Issues Encountered:**
+- Described the app as very intuitive.
+- Emphasized the importance of having both Spanish and English versions and recommended implementing a language selector.
+- Appreciated that the map visually displays the route progression alongside the corresponding stops.
+- Compared the scheduled time display to how airline routes present timetables — considered it an excellent reference for understanding travel schedules.
+- Praised the fare display, noting that many buses in Medellín do not even show their price on a sign.
+- Considered the current version solid but recommended progressively adding more routes.
+- Suggested making it explicit that all routes always pass through Universidad EAFIT.
+- Appreciated the map for the spatial orientation it provides to the user.
+- Recommended adding GPS in a future version so the map automatically follows the user's position.
+- Highlighted that the map helps users discover different landmarks and orient themselves effectively.
+- Noted that the app loads very quickly.
+
+---
+
 ---
 ### **3.13 Results Analysis**
 
+**Common Usability Issues:**
+- **Language inconsistency:** Two users flagged that the interface mixes English and Spanish content. The professor also recommended officially supporting both languages through a language selector.
+- **Undifferentiated filters:** User 3 noted that the "Most Direct" and "Cheapest" filters cause confusion because they display the same price for both options.
+- **AI loading time:** User 1 noticed that the AI takes a noticeable amount of time to generate stop information on the map.
+- **Route coverage:** Multiple users mentioned that the system needs more routes to be fully useful for daily commuting.
+
+**Differences in Performance:**
+- User 4 (professor) was the fastest, completing the full flow in 1 minute 40 seconds with zero errors.
+- User 1 completed the task in 2 minutes 40 seconds and User 2 in 3 minutes 17 seconds, both within the defined success threshold of 4 minutes.
+- User 3 was the only one who made an error by attempting to set the same location as both origin and destination, though the system handled it correctly.
+
+**Strengths of the System:**
+- All four users completed the full task flow with a 100% completion rate.
+- Overall loading speed was praised across all users, particularly by the professor.
+- The AI-generated tips were valued as interesting and useful, especially for users unfamiliar with the city.
+- The interactive map was well received for its ability to visually orient the user throughout the route.
+- Error handling was specifically highlighted as a positive aspect of the system.
+- The fare and scheduled time display were considered differentiating features compared to other existing transport apps.
+
+**Critical Pain Points:**
+- Language inconsistency throughout the interface.
+- AI response time for stop descriptions on the map.
+- "Most Direct" and "Cheapest" filters lack clear price differentiation.
+- Absence of bus photos makes real-world stop identification harder.
+- Limited number of routes currently available in the system.
+
+---
+
 ---
 ### **3.14 Conclusions and Improvement Opportunities**
+
+**Does the system meet usability expectations?**
+Yes. All four users successfully completed the full task flow. Completion times were within the established success criteria, and the AI-generated tips received positive ratings from all participants. The system demonstrated strong usability fundamentals, with an intuitive navigation flow and effective error handling.
+
+**Key Improvements to Implement:**
+- **Language selector:** Implement a language toggle (Spanish / English) so users can choose their preferred language, eliminating the current inconsistency.
+- **Filter differentiation:** Review the pricing logic between the "Most Direct" and "Cheapest" filters so they offer genuinely different results, or merge them if the price will always be the same.
+- **AI response time optimization:** Reduce the loading time for AI-generated tips on the map stop popups.
+- **Bus photos:** Add reference photos or visual icons for each bus line to help users identify the correct bus at a stop.
+- **Route expansion:** Increase the number of available routes in the system to improve coverage across Medellín.
+
+**Prioritized Recommendations for Future Iterations:**
+1. Implement a language selector (Spanish / English).
+2. Optimize the AI response time for map stop popups.
+3. Review and differentiate the "Most Direct" and "Cheapest" filters.
+4. Add bus photos or visual icons for route identification.
+5. Expand the route database to cover more of Medellín's transport network.
+6. Integrate real-time GPS tracking so the map automatically follows the user's position.
+7. Explore integration with external applications such as Moovit.
 
 ---
 
