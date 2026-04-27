@@ -102,10 +102,11 @@ One user can perform multiple search queries and generate various trips accordin
 Each route is strictly defined by exactly two places: an Origin and a Destination.
 
 Route (1..2) ----<> (1) Entire_Trip (Aggregation)
-An Entire_Trip is composed of either one direct route or two routes in the case of a transfer (Transbordo). This replaces the old "Section" model for a more efficient execution.
+An Entire_Trip is composed of either one direct route or two routes in the case of a transfer (Transbordo).
 
 Route (*) ---- (1) Place (Association)
-Multiple routes can share the same Place as a starting or ending point (e.g., many routes start or end at "Universidad EAFIT").
+Multiple routes can share the same Place as a starting or ending point (e.g., many routes start or end at Universidad EAFIT).
+
 ---
 
 ## **2. Mockups**
