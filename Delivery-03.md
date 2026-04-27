@@ -110,6 +110,9 @@ Multiple routes can share the same Place as a starting or ending point (e.g., ma
 
 ## **2. Corporate Image** 
 
+
+[marcaRutasEAFIT.pdf](https://github.com/user-attachments/files/27107769/marcaRutasEAFIT.pdf)
+
 ---
 
 ## **3. Usability & User Experience Acceptance Test**
