@@ -93,7 +93,7 @@ Route: The core entity of the transport system.  this class integrates transport
 
 Entire_Trip : A dynamic class that manages the business logic of a search. It calculates if a trip is direct or requires a transfer (Transbordo) by connecting two Ruta objects. 
 
-##Relations between classes
+## Relations between classes
 
 User (1) ---- (0..*) Entire_Trip (Association)
 One user can perform multiple search queries and generate various trips according to their needs.
