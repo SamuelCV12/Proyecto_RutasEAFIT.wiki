@@ -53,7 +53,9 @@ Third-party services hosted outside the project's infrastructure:
 ---
 
 ### **1.2. Component Diagram**
+<img width="1132" height="841" alt="Diagrama_componentesP1_drawio (1) drawio" src="https://github.com/user-attachments/assets/73df40a8-1072-4b83-b175-ede6e133b51b" />
 
+### **Link Deployment Diagram:** https://drive.google.com/file/d/1SSZ-_hYUlqSX9eAUbf7rf3CAyIgzJDO1/view?usp=sharing
 ---
 
 ### **1.3. Data Model**
