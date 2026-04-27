@@ -593,6 +593,8 @@ Yes. All four users successfully completed the full task flow. Completion times 
 ## **4. Project Management**
 ### **4.1 Weekly Meetings**
 
+* **Weekly:** 
+
 ---
 ### **4.3. Retrospective**
 
