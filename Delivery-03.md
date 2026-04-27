@@ -593,10 +593,29 @@ Yes. All four users successfully completed the full task flow. Completion times 
 ## **4. Project Management**
 ### **4.1 Weekly Meetings**
 
-* **Weekly:** 
+* **Weekly 03:** [WeeklyPI.pdf](https://github.com/user-attachments/files/27108836/WeeklyPI.pdf)
+* **Weekly 04:** [WeeklyPI (1).pdf](https://github.com/user-attachments/files/27108856/WeeklyPI.1.pdf)
+
 
 ---
 ### **4.3. Retrospective**
+
+#### What should we continue to do? (Best Practices)
+- Maintaining clear and descriptive commit messages in the repository.
+- Holding weekly meetings to track progress and identify blockers early.
+- Dividing tasks according to each team member's strengths.
+- Documenting each feature and decision made during the sprint.
+
+#### What should we start doing? (Process Improvements)
+- Implementing a language selector to offer the interface in both Spanish and English.
+- Adding more routes progressively to increase the system's coverage across Medellín.
+- Optimizing the AI response time for the map stop popups.
+- Adding bus photos to help users identify the correct vehicle at each stop.
+
+#### What should we stop doing? (Process Problems and Bottlenecks)
+- Leaving interface language inconsistencies unresolved — mixing English and Spanish content affects the user experience.
+- Waiting until the last sprint to address usability issues that could have been identified earlier.
+- Having undifferentiated filters ("Most Direct" and "Cheapest") that display the same price, causing user confusion.
 
 ---
 
