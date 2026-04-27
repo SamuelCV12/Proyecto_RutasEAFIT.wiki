@@ -104,6 +104,8 @@ An Entire_Trip is composed of either one direct route or two routes in the case 
 
 Route (*) ---- (1) Place (Association)
 Multiple routes can share the same Place as a starting or ending point (e.g., many routes start or end at Universidad EAFIT).
+
+
 ---
 
 ## **2. Corporate Image** 
