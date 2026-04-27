@@ -77,6 +77,33 @@ Overall, this architecture separates concerns into distinct components, ensuring
 
 ### **1.3. Data Model**
 
+
+
+
+## PDF: [DiagClase1.pdf](https://github.com/user-attachments/files/27108373/DiagClase1.pdf)
+
+---
+User: Manages the credentials and profile of the student. It handles the security layer, including login, registration, and session authentication using Django's built-in security framework.
+
+Place: Represents a physical geographic point within the city or university. It stores the exact coordinates (latitude and longitude) and the formal name. This class is the foundation for calculating distances and rendering the interactive map.
+
+Route: The core entity of the transport system.  this class integrates transport information, pricing, and timing. It uses a desynchronized paradas_intermedias (TextField) to store stops.
+
+Entire_Trip : A dynamic class that manages the business logic of a search. It calculates if a trip is direct or requires a transfer (Transbordo) by connecting two Ruta objects. 
+
+## Relations between classes
+
+User (1) ---- (0..*) Entire_Trip (Association)
+One user can perform multiple search queries and generate various trips according to their needs.
+
+ Place (2) ---- (1) Route (Association)
+Each route is strictly defined by exactly two places: an Origin and a Destination.
+
+Route (1..2) ----<> (1) Entire_Trip (Aggregation)
+An Entire_Trip is composed of either one direct route or two routes in the case of a transfer (Transbordo).
+
+Route (*) ---- (1) Place (Association)
+Multiple routes can share the same Place as a starting or ending point (e.g., many routes start or end at Universidad EAFIT).
 ---
 
 ## **2. Corporate Image** 
