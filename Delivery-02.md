@@ -80,76 +80,32 @@ The system is divided into three main layers.
 
 ## 1.3. **Data Model**
 
-![diagClass](https://github.com/user-attachments/assets/7820923f-bb65-476d-89ae-9c13a40f0ad0)
 
-## PDF: [diagClases.pdf](https://github.com/user-attachments/files/26100789/diagClases.pdf)
+
+## PDF: [DiagClase1.pdf](https://github.com/user-attachments/files/27108373/DiagClase1.pdf)
 
 ---
-## **Description**
+User: Manages the credentials and profile of the student. It handles the security layer, including login, registration, and session authentication using Django's built-in security framework.
 
-**These are the classes implemented for the purpose of this project:**
+Place: Represents a physical geographic point within the city or university. It stores the exact coordinates (latitude and longitude) and the formal name. This class is the foundation for calculating distances and rendering the interactive map.
 
-- User: implements all the data a user gives to the website, including the process of login, register and authentication.
+Route: The core entity of the transport system.  this class integrates transport information, pricing, and timing. It uses a desynchronized paradas_intermedias (TextField) to store stops.
 
-- Place: Is the general view of the place the user is located or is planning to arrive. It has attributes such as the name, longitude, latitude, and its address in string for the user to locate themselves.
+Entire_Trip : A dynamic class that manages the business logic of a search. It calculates if a trip is direct or requires a transfer (Transbordo) by connecting two Ruta objects. 
 
-- Stop: Has the location of the stop a bus passes through, including the neighborhood, its name and a method for getting the distance.
+##Relations between classes
 
-- Stop_Schedule: Represents a specific instance in time when a bus arrives at a stop. It includes methods such as getWaitTime() to estimate the user's waiting time, and isNextArrival() to check if the bus is approaching.
+User (1) ---- (0..*) Entire_Trip (Association)
+One user can perform multiple search queries and generate various trips according to their needs.
 
-- Section: A section is the part of an Entire_Trip with its name, sectionOrder, and hour for the arrival and departure, with the methods for calculating the duration of a section and validating the connection between different sections.
+ Place (2) ---- (1) Route (Association)
+Each route is strictly defined by exactly two places: an Origin and a Destination.
 
-- Entire_Trip: Is the collection of sections including the whole duration, cost, and distance of the trip; it has a method that generates the steps of the entire trip step by step.
+Route (1..2) ----<> (1) Entire_Trip (Aggregation)
+An Entire_Trip is composed of either one direct route or two routes in the case of a transfer (Transbordo). This replaces the old "Section" model for a more efficient execution.
 
-- Bus: is the instance of a bus with its id. 
-
-- Bus_Route: is the instance of a route done by a bus; it has the beginning of the route and its ending, and also it has the fare of the bus. It has the method that gives the information if the route is available at the current time. 
-
-- Route_Stop: a class with the order of the stops in a route
-
-### Relations between classes.
-
-User    (1) ---- (0..*)     Entire_Trip (Association)
-
-One user carries out 0 or many trips.
-
-Place  (1) --- (2)  Entire_Trip  (Association)
-
-A trip has 2 places (Origin and Destination)
-and a place is in a trip.
-
-Entire_Trip (1) <>---- (*)   Section (Composition)
-
-A trip is composed of different sections and a section is only on one trip.
-
-Bus_Route (1) --- (*) Route_Stop  (Association)
-
-One Bus_Route has various Route_Stops
-
-Route_Stop (*) ---- (1)  Stop  (Association)
-
-One Stop has various Route_Stops
-
-Stop (1) ---- (*) Section  (Association)
-
-A stop has many sections with the stop as the origin  
-
-Stop (1) ---- (*) Section  (Association)
-
-A stop has many sections with the stop as the destination
-
-Bus (1) ---- (0..*) Stop_Schedule  (Association)
-
-One bus possesses 0 or various stop schedules
-
-Section (*) ---- (0..1) Bus_Route (Association)
-
-A section uses zero or one bus route (zero if the section is a walking segment).
-
-Stop_Schedule (0..*) ---- (1) Stop (Association) 
-
-Multiple schedules are registered at one specific physical stop.
-
+Route (*) ---- (1) Place (Association)
+Multiple routes can share the same Place as a starting or ending point (e.g., many routes start or end at "Universidad EAFIT").
 ---
 
 ## **2. Mockups**
