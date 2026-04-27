@@ -56,6 +56,22 @@ Third-party services hosted outside the project's infrastructure:
 <img width="1132" height="841" alt="Diagrama_componentesP1_drawio (1) drawio" src="https://github.com/user-attachments/assets/73df40a8-1072-4b83-b175-ede6e133b51b" />
 
 ### **Link Deployment Diagram:** https://drive.google.com/file/d/1SSZ-_hYUlqSX9eAUbf7rf3CAyIgzJDO1/view?usp=sharing
+
+The diagram represents a service-oriented architecture designed to provide intelligent route planning and user interaction through modern technologies.
+
+At the frontend layer, the system includes both web and mobile interfaces, allowing users to interact with the platform. This layer also manages the language switch feature and integrates an interactive map using Leaflet for real-time route visualization.
+
+The frontend communicates with the API layer, developed using Spring Boot. This layer acts as the central entry point for all client requests through REST APIs. It handles route-related operations, integrates artificial intelligence services, and manages currency conversion functionalities.
+
+A key feature of the system is the integration with Google Gemini, which provides intelligent route recommendations based on user context and preferences. This enhances decision-making beyond simple distance calculations.
+
+The backend layer, built with Django, is responsible for core business logic, including route management, search operations, authentication, and data processing through an ORM.
+
+Data persistence is handled by PostgreSQL, which stores all relevant system information such as users, routes, and transactions.
+
+Additionally, the system connects to external services, including AI and currency exchange APIs, enabling advanced features like real-time recommendations and currency conversion.
+
+Overall, this architecture separates concerns into distinct components, ensuring scalability, maintainability, and efficient integration of intelligent services.
 ---
 
 ### **1.3. Data Model**
