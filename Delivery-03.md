@@ -75,12 +75,11 @@ Additionally, the system connects to external services, including AI and currenc
 Overall, this architecture separates concerns into distinct components, ensuring scalability, maintainability, and efficient integration of intelligent services.
 ---
 
-### **1.3. Data Model**
+## **1.3. Data Model**
 
+<img width="1152" height="676" alt="image" src="https://github.com/user-attachments/assets/ef2607ec-ba3e-403e-9969-62c2a1b432eb" />
 
-
-
-## PDF: [DiagClase1.pdf](https://github.com/user-attachments/files/27108373/DiagClase1.pdf)
+### PDF: [DiagClase1.pdf](https://github.com/user-attachments/files/27108373/DiagClase1.pdf)
 
 ---
 User: Manages the credentials and profile of the student. It handles the security layer, including login, registration, and session authentication using Django's built-in security framework.
